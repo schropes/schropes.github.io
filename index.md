@@ -113,16 +113,16 @@ Projects include:
 
 <h2 id="workshops">Service</h2>
 
-### Academic Service
+### Academic Leadership
 I actively contribute to the development of emerging standards within HCI communities related to AI in mixed methods work with scientific and civic impacts. My past workshops include:
 
 - **[Standards for LLMs in Human Subjects Research](https://sites.google.com/andrew.cmu.edu/chi-llm-simulacra/home)** (CHI 2026 Workshop): developing methodological guidance for researchers using LLMs in human-subjects studies.
 - **[LLMs as Research Tools](https://dl.acm.org/doi/10.1145/3613905.3636301)** (CHI 2024 Workshop): convening researchers around the use of LLMs in research within HCI and related fields.
 - **[NLP for Democracy](https://sites.google.com/andrew.cmu.edu/nlp4democracy/home)** (COLM 2025 Workshop): convening researchers in NLP, HCI, and related fields using LLMs in democracy-related work.
 
-### University Service
+### University Leadership
 
-In addition to service to my academic communities, I am also actively involved in university life at MIT as a [Graduate Resident Advisor](https://maseeh.mit.edu/house-team), a position I have held for 5 years. In this role, I have lived with and mentored 85 undergraduates per year, supporting them in both academic and personal concerns through their undergraduate careers.
+In addition to service to my academic communities, I am also actively involved in university life at MIT as a [Graduate Resident Advisor](https://maseeh.mit.edu/house-team), a position I have held for 5 years. In this role, I have lived with and mentored 85 undergraduates per year, supporting them in both academic and personal concerns through their undergraduate careers, a perspective for which I am regularly consulted in decision-making about undergraduate residential life at the Institute.
 
 ---
 
