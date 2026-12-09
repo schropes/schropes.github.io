@@ -59,13 +59,13 @@
 My research asks how AI is transforming the production, interpretation, and communication of knowledge.
 A central theme of my work is understanding **LLMs as interpretation machines**: systems that increasingly participate in how people analyze information, construct meaning, and produce knowledge.
 
-My work focuses on three connected questions:
+My work focuses on three connected areas:
 
 ---
 
 ## 1. Designing AI Systems for Knowledge Work and Civic Insight
 
-How can we design AI systems that support human sensemaking from multiple perspectives, given that humans anchor on AI outputs?
+*How can we design AI systems that support human sensemaking from multiple perspectives?*
 
 I build and evaluate AI tools that support data exploration, analysis, and research within organizations. These systems serve as both practical tools and research instruments for understanding how people use AI to make sense of complex information. This work emphasizes a combination of lab studies and learning from real-world deployments with partners in the civic sector, including National Public Radio, the City of Durham, and the [Connecticut Citizens' Assembly on Property Taxes](https://ct-citizens-assembly.org/).
 
@@ -83,7 +83,7 @@ Projects include:
 
 ## 2. Understanding AI-Mediated Interpretation and Judgment
 
-When AI systems mediate human interpretation, how do they shape us?
+*When AI systems mediate human interpretation, how do they shape what we produce?*
 
 I study how AI assistance on subjective tasks like text annotation influences judgment, how interface design mediates these judgements, and how this measurable influence of AI can shape downstream evaluation processes of AI's performance in these tasks.
 
@@ -95,7 +95,7 @@ Projects include:
 
 ## 3. AI and the Transformation of Knowledge Production
 
-As AI becomes part of research and communication, how are norms and methods changing, and what new risks and opportunities are introduced?
+*As AI becomes part of research and communication, how are norms and methods changing, and what new risks and opportunities are introduced?*
 
 I investigate how AI reshapes scientific practice, accountability, and the social processes through which knowledge is produced, contributing to work on metascience along the way. I have also looked at how users negotiate meaning in explicitly personal, interpretive tasks, like tarot reading.
 
