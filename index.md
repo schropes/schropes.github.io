@@ -63,34 +63,33 @@ My work focuses on three connected questions:
 
 ---
 
-## 1. Understanding AI-Mediated Interpretation and Judgment
-
-When AI systems participate in interpretation, how do they influence human reasoning?
-
-I study when AI assistance improves judgment, when people over-rely on AI outputs, and how AI changes subjective decision-making processes.
-
-Projects include:
-
-- **[Just Put a Human in the Loop?](https://aclanthology.org/anthology-files/pdf/findings/2025.findings-acl.1323.pdf)** (ACL Findings 2025): a large experimental study of LLM-assisted subjective annotation, examining how people use and evaluate AI-generated suggestions in interpretive tasks. Humans heavily anchor on LLM suggestions when annotating subjective data, even when they're given the chance to change the labels. The interface in which the suggestion is presented affects the strength of the effect. If humans "review" LLM outputs when constructing ground truth data sets, they will likely overestimate the model's performance.
-- Research on **AI-assisted qualitative coding and annotation**, investigating how LLMs influence human labeling, judgment, and decision-making.
-
----
-
-## 2. Designing AI Systems for Knowledge Work
+## 1. Designing AI Systems for Knowledge Work and Civic Insight
 
 How can we design AI systems that support human sensemaking from multiple perspectives, given that humans anchor on AI outputs?
 
-I build and evaluate AI tools that augment qualitative analysis, conversation exploration, and research workflows. These systems serve as both practical tools and research instruments for understanding how people use AI to make sense of complex information.
+I build and evaluate AI tools that support data exploration, analysis, and research within organizations. These systems serve as both practical tools and research instruments for understanding how people use AI to make sense of complex information. This work emphasizes a combination of lab studies and learning from real-world deployments with partners in the civic sector, including National Public Radio, the City of Durham, and the [Connecticut Citizens' Assembly on Property Taxes](https://ct-citizens-assembly.org/).
 
 Projects include:
 
-- **[Forage](http://forage.ccc-mit.org:8501/)** (CHI 2026): a RAG-based conversation sensemaking system studied with NPR journalists and public-sector workers from the City of Durham, North Carolina. This project showed main use cases for RAG-search in qualitative data analysis, and built and evaluated features that surfaced multiple AI "perspectives" on the same data in order to counteract researcher bias.
+- **[Forage](http://forage.ccc-mit.org:8501/)** (CHI 2026): a RAG-based conversation sensemaking system studied with NPR journalists and public-sector workers from the City of Durham, North Carolina. This project showed main use cases for RAG-search in qualitative data synthesis drawn from real user logs, and also built and evaluated features that surfaced multiple AI "perspectives" on the same data in order to counteract researcher confirmation bias.
   - Paper: [CHI 2026 paper](https://dl.acm.org/doi/10.1145/3772318.3791640)
 
-- **[LLMs in Qualitative Research](https://dl.acm.org/doi/full/10.1145/3706598.3713120)** (CHI 2025): examined current opportunities and challenges when using LLMs in mixed methods and qualitative research workflows, producing a series of decision checkpoints to support researcher intentionality.
+- **MaxiBridge** (Revise and Resubmit, CHI 2027): a collaboration with [Sulekha Kishore](https://sukishore12.github.io/). MaxiBridge is a system to connect insights from public input with a team of 98 deliberators that formed the Connecticut Citizens' Assembly on property taxes. The work contributes insight from deploying the public input system and a visualization dashboard for deliberators. We discuss uptake, and share reflection on the unique needs an evolving, temporary audience like a citizens' assembly brings to civic tool design. 
 
-- **[Fora: A Corpus and Framework for the Study of Facilitated Dialogue](https://github.com/schropes/fora-corpus)** (ACL 2024): a dataset and framework for studying facilitated dialogue and collaborative meaning-making.
+- **[Fora: A Corpus and Framework for the Study of Facilitated Dialogue](https://github.com/schropes/fora-corpus)** (ACL 2024): a dataset and framework for studying facilitated dialogue and collaborative meaning-making, with many conversations drawn from public conversations with partners such as the NYC Public Health Corps, or the Cambridge city council.
   - Paper: [ACL 2024 paper](https://aclanthology.org/2024.acl-long.754/)
+
+---
+
+## 2. Understanding AI-Mediated Interpretation and Judgment
+
+When AI systems mediate human interpretation, how do they shape us?
+
+I study how AI assistance on subjective tasks like text annotation influences judgment, how interface design mediates these judgements, and how this measurable influence of AI can shape downstream evaluation processes of AI's performance in these tasks.
+
+Projects include:
+
+- **[Just Put a Human in the Loop?](https://aclanthology.org/anthology-files/pdf/findings/2025.findings-acl.1323.pdf)** (ACL Findings 2025): a large experimental study of LLM-assisted subjective annotation, examining how people use and evaluate AI-generated suggestions in interpretive tasks. Humans heavily anchor on LLM suggestions when annotating subjective data, even when they're given the chance to change the labels. The interface in which the suggestion is presented affects the strength of the effect. If humans "review" LLM outputs when constructing ground truth data sets, they will likely overestimate the model's performance. Finally, putting humans in the position to review LLM outputs does not make them faster at completing the annotation task, confirming findings from other parallel work regarding the increasing "verification bottleneck" LLMs can bring to work.
 
 ---
 
@@ -98,9 +97,11 @@ Projects include:
 
 As AI becomes part of research and communication, how are norms and methods changing, and what new risks and opportunities are introduced?
 
-I investigate how AI reshapes scientific practice, accountability, and the social processes through which knowledge is produced.
+I investigate how AI reshapes scientific practice, accountability, and the social processes through which knowledge is produced, contributing to work on metascience along the way. I have also looked at how users negotiate meaning in explicitly personal, interpretive tasks, like tarot reading.
 
 Projects include:
+
+- **[LLMs in Qualitative Research](https://dl.acm.org/doi/full/10.1145/3706598.3713120)** (CHI 2025): examined current opportunities and challenges when using LLMs in mixed methods and qualitative research workflows, producing a series of decision checkpoints to support researcher intentionality.
 
 - **[Disclosure without Engagement](https://dl.acm.org/doi/pdf/10.1145/3715275.3732079)** (FAccT 2025): a study of positionality statements in FAccT, a major AI research community, and how researchers engage with questions of accountability and reflexivity.
 
@@ -112,13 +113,16 @@ Projects include:
 
 <h2 id="workshops">Service</h2>
 
-I also actively contribute to the development of emerging standards within HCI communities related to AI in mixed methods work with scientific and civic impacts. My past workshops include:
+### Academic Service
+I actively contribute to the development of emerging standards within HCI communities related to AI in mixed methods work with scientific and civic impacts. My past workshops include:
 
 - **[Standards for LLMs in Human Subjects Research](https://sites.google.com/andrew.cmu.edu/chi-llm-simulacra/home)** (CHI 2026 Workshop): developing methodological guidance for researchers using LLMs in human-subjects studies.
 - **[LLMs as Research Tools](https://dl.acm.org/doi/10.1145/3613905.3636301)** (CHI 2024 Workshop): convening researchers around the use of LLMs in research within HCI and related fields.
 - **[NLP for Democracy](https://sites.google.com/andrew.cmu.edu/nlp4democracy/home)** (COLM 2025 Workshop): convening researchers in NLP, HCI, and related fields using LLMs in democracy-related work.
 
-In addition to service to my academic communities, I am also actively involved as a Graduate Resident Advisor at MIT, where I have lived with and mentored undergraduates across fields at the Institute for four years.
+### University Service
+
+In addition to service to my academic communities, I am also actively involved in university life at MIT as a [Graduate Resident Advisor](https://maseeh.mit.edu/house-team), a position I have held for 5 years. In this role, I have lived with and mentored 85 undergraduates per year, supporting them in both academic and personal concerns through their undergraduate careers.
 
 ---
 
