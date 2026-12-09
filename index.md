@@ -81,7 +81,7 @@ Projects include:
 
 ---
 
-## 2. Understanding AI-Mediated Interpretation and Judgment
+## 2. Understanding AI-Mediated Interpretation
 
 *When AI systems mediate human interpretation, how do they shape what we produce?*
 
@@ -97,7 +97,7 @@ Projects include:
 
 *As AI becomes part of research and communication, how are norms and methods changing, and what new risks and opportunities are introduced?*
 
-I investigate how AI reshapes scientific practice, accountability, and the social processes through which knowledge is produced, contributing to work on metascience along the way. I have also looked at how users negotiate meaning in explicitly personal, interpretive tasks, like tarot reading.
+I investigate how AI reshapes scientific practice, accountability, and the social processes through which knowledge is produced, contributing to work on metascience within my academic communities, including FAccT and CHI, along the way.
 
 Projects include:
 
